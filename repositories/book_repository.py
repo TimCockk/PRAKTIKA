@@ -1,4 +1,5 @@
-from models import Book, db
+from models import db
+from models.book import Book
 
 
 class BookRepository:

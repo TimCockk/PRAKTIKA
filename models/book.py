@@ -1,4 +1,4 @@
-from models.user import db
+from . import db
 
 
 class Book(db.Model):
